@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Research dataset
+data/*.csv
+data/*.jsonl
+
+# Model checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Experiment outputs
+results/*.csv
+results/*.json
+results/*.log
+
+# System files
+.DS_Store
